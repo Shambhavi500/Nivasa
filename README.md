@@ -207,6 +207,13 @@ flowchart TB
 Requires Python 3.11+ and Node 20+.
 
 ```bash
+git clone https://github.com/Shambhavi500/Nivasa.git
+cd Nivasa
+```
+
+Copy `backend/.env.example` to `backend/.env` and `frontend/.env.example` to `frontend/.env` if you want to change the defaults.
+
+```bash
 cd backend
 python -m venv .venv
 .venv/Scripts/activate        # macOS/Linux: source .venv/bin/activate
